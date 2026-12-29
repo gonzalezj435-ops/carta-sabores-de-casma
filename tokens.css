@@ -1,0 +1,33 @@
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.9375rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem;
+  --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1440px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+  --color-paper: oklch(99.2% 0.003 30); --color-paper-2: oklch(96.6% 0.006 30); --color-paper-3: oklch(92.8% 0.008 30);
+  --color-ink: oklch(22% 0.008 30); --color-ink-2: oklch(34% 0.008 30); --color-muted: oklch(45% 0.008 30);
+  --color-rule: oklch(89% 0.006 30); --color-orange: oklch(67% 0.17 48); --color-gold: oklch(79% 0.14 80); --color-accent-mist: oklch(93% 0.03 29); --color-accent-line: oklch(62% 0.14 29);
+  --color-accent: oklch(57% 0.18 29); --color-accent-strong: oklch(49% 0.17 29); --color-accent-soft: oklch(95.2% 0.03 29); --color-accent-deep: oklch(43% 0.16 29); --color-accent-text: oklch(49% 0.17 29); --color-accent-ink: oklch(99.2% 0.003 30); --color-focus: oklch(52% 0.2 29);
+  --color-band: oklch(20% 0.008 30); --color-band-2: oklch(27% 0.008 30); --color-band-ink: oklch(97% 0.003 30); --color-band-muted: oklch(80% 0.006 30); --color-band-rule: oklch(36% 0.008 30);
+  --color-tile: oklch(99.2% 0.003 30); --color-qr: oklch(20% 0.008 30); --color-on-tile: oklch(22% 0.008 30); --color-on-tile-muted: oklch(45% 0.008 30); --color-scrim: oklch(15% 0.006 30 / 0.55);
+  --color-on-photo: oklch(98.5% 0.008 70); --color-on-photo-muted: oklch(90% 0.02 70); --color-photo-shade-1: oklch(18% 0.02 40 / 0.5); --color-photo-shade-2: oklch(16% 0.02 40 / 0.78);
+  --shadow-bar: 0 6px 16px oklch(20% 0.008 30 / 0.06);
+  --font-display: "Comfortaa", ui-rounded, system-ui, sans-serif; --font-body: "Figtree", ui-sans-serif, system-ui, sans-serif; --font-outlier: var(--font-body);
+  --radius-card: 18px; --radius-thumb: 14px; --radius-pill: 999px; --rule-hair: 1px;
+  --shadow-card: none;
+  --shadow-float: 0 2px 4px oklch(20% 0.008 30 / 0.12), 0 14px 32px oklch(20% 0.008 30 / 0.22);
+  --tracking-display: -0.02em;
+}
+
+/* noche: misma marca, carbón de fondo, para mesas con poca luz */
+:root[data-modo="noche"] {
+  --color-paper: oklch(17.5% 0.008 30); --color-paper-2: oklch(22% 0.008 30); --color-paper-3: oklch(27% 0.008 30);
+  --color-ink: oklch(96.5% 0.003 30); --color-ink-2: oklch(87% 0.004 30); --color-muted: oklch(76% 0.006 30);
+  --color-rule: oklch(31% 0.008 30);
+  --color-accent: oklch(68% 0.16 29); --color-accent-soft: oklch(27% 0.05 29); --color-accent-text: oklch(72% 0.15 29); --color-focus: oklch(70% 0.16 29);
+  --color-band: oklch(13% 0.006 30); --color-band-2: oklch(20% 0.008 30);
+  --shadow-card: none;
+}
